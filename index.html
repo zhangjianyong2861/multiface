@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiface 企业官网</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:"微软雅黑",sans-serif;color:#333;background:#f8f9fa;line-height:1.6;}
+        a{text-decoration:none;color:#333;}
+        .container{width:90%;max-width:1200px;margin:0 auto;}
+
+        /* 头部导航 */
+        header{background:#fff;box-shadow:0 1px 5px #eee;}
+        .head-box{display:flex;justify-content:space-between;align-items:center;padding:15px 0;}
+        .logo{font-size:24px;font-weight:bold;color:#222;}
+        .nav a{margin-left:25px;font-size:15px;transition:0.3s;}
+        .nav a:hover{color:#0066cc;}
+
+        /* 轮播横幅 */
+        .banner{width:100%;height:400px;background:#eef2f5;display:flex;align-items:center;justify-content:center;color:#666;font-size:28px;}
+
+        /* 板块通用 */
+        .section{padding:60px 0;background:#fff;margin:20px 0;}
+        .title{text-align:center;font-size:26px;margin-bottom:40px;color:#222;}
+        .title::after{content:"";display:block;width:60px;height:3px;background:#0066cc;margin:10px auto;}
+
+        /* 企业简介 */
+        .about-text{max-width:800px;margin:0 auto;text-align:center;font-size:16px;color:#555;}
+
+        /* 产品预览 */
+        .product-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;}
+        .product-item{background:#f8f9fa;padding:20px;text-align:center;}
+        .product-item h4{margin:15px 0 10px;}
+
+        /* 底部 */
+        footer{background:#222;color:#aaa;text-align:center;padding:30px 0;margin-top:20px;}
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header>
+        <div class="container head-box">
+            <div class="logo">Multiface</div>
+            <div class="nav">
+                <a href="index.html">首页</a>
+                <a href="about.html">企业简介</a>
+                <a href="product.html">产品中心</a>
+                <a href="news.html">新闻资讯</a>
+                <a href="contact.html">联系我们</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 首页横幅 -->
+    <div class="banner">
+        简约商务 · 专业定制服务
+    </div>
+
+    <!-- 企业简介板块 -->
+    <div class="section">
+        <div class="container">
+            <h2 class="title">企业简介</h2>
+            <div class="about-text">
+                专注行业多年，以稳定品质、诚信经营为核心，
+                为客户提供优质产品与完善服务，欢迎各界合作洽谈。
+            </div>
+        </div>
+    </div>
+
+    <!-- 产品展示板块 -->
+    <div class="section">
+        <div class="container">
+            <h2 class="title">产品中心</h2>
+            <div class="product-list">
+                <div class="product-item">
+                    <h4>产品系列一</h4>
+                    <p>高品质标准 · 稳定耐用</p>
+                </div>
+                <div class="product-item">
+                    <h4>产品系列二</h4>
+                    <p>定制化方案 · 按需匹配</p>
+                </div>
+                <div class="product-item">
+                    <h4>配套服务</h4>
+                    <p>全程售后 · 快速响应</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <footer>
+        <p>© 2025 multiface.com.cn 版权所有 | 企业官网</p>
+    </footer>
+</body>
+</html>
